@@ -12,6 +12,8 @@ import KillCritic from "./pages/KillCritic";
 import Project from "./pages/Projects";
 import ProjectDetails from "./pages/ProjectDetails";
 import Features from "./pages/Features";
+import HowItWork from "./pages/how_it_work";
+import Ai_mentor from "./pages/Ai_mentor";
 
 import ProtectedRoute from "./components/ProtectedRoute";
 
@@ -78,6 +80,15 @@ function App() {
 
 
         </Route>
+
+        <Route
+            path="/how-it-works"
+            element={<HowItWork />}
+          />
+        <Route
+            path="/ai-mentor"
+            element={<Ai_mentor />}
+          />
 
         <Route path="*" element={<NotFound />} />
 
