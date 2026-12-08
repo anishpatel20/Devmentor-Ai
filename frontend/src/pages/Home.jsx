@@ -20,18 +20,20 @@ function Home() {
           </Link>
 
           {/* Navigation */}
-          <div className="hidden gap-8 text-sm text-gray-400 md:flex">
+          <div className="hidden gap-13 text-sm text-gray-400 md:flex">
            <Link to="/features" className="hover:text-white">
            Features
            </Link>
 
-            <a href="#how-it-works" className="hover:text-white">
+            <Link to="/how-it-works" className="hover:text-white">
               How It Works
-            </a>
+            </Link>
 
-            <a href="#mentor" className="hover:text-white">
-              AI Mentor
-            </a>
+            {/* <Link to="/ai-mentor" className="hover:text-white">
+              Ai-mentor
+            </Link> */}
+
+            
           </div>
 
           {/* Buttons */}
